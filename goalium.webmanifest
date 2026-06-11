@@ -1,0 +1,17 @@
+{
+  "id": "goalium",
+  "name": "GOALIUM — Vive el Mundial",
+  "short_name": "GOALIUM",
+  "description": "Vive el Mundial. Tu app del fútbol.",
+  "start_url": "goalium.html",
+  "scope": "goalium.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "icons": [
+    { "src": "goalium-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "goalium-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "goalium-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
